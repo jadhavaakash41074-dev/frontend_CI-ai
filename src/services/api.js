@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5001/api", // backend URL
+  baseURL: "http://54.252.214.30:8080", // backend URL
 });
 
 // attach token automatically
