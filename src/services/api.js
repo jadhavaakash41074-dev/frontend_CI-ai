@@ -2,10 +2,9 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://ec2-54-252-214-30.ap-southeast-2.compute.amazonaws.com/api",
+  baseURL: "http://ec2-54-252-214-30.ap-southeast-2.compute.amazonaws.com:8080/api",
 });
 
-// Attach token automatically
 API.interceptors.request.use((req) => {
   const token = localStorage.getItem("token");
 
