@@ -1,10 +1,11 @@
+
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://54.252.214.30:8080", // backend URL
+  baseURL: "http://54.252.214.30:8080/api",
 });
 
-// attach token automatically
+// Attach token automatically
 API.interceptors.request.use((req) => {
   const token = localStorage.getItem("token");
 
